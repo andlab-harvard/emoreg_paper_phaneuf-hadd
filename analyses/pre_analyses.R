@@ -4,7 +4,7 @@
 
 # Written by: Camille Phaneuf-Hadd (cphaneuf@g.harvard.edu)
 #             Shuyao Wang (shuyao_wang@fas.harvard.edu)
-# Last updated: 4/21/26
+# Last updated: 10/29/26
 
 ### Rundown -----
 
@@ -288,6 +288,8 @@ ggcorrplot(cor_age_matrix,
            insig = "pch",
            pch.col = "grey",
            pch.cex = 14,
+           digits = 3,
+           nsmall = 3,
            title = "Pairwise Pearson Correlations") +
   scale_fill_gradient2(name = "r",
                        low = dark_blue,
