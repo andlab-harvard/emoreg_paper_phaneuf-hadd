@@ -6,23 +6,23 @@ lm(formula = Webb ~ Age * FOS + Stroop + NBack, data = simp_df)
 
 Residuals:
      Min       1Q   Median       3Q      Max 
--13.7392  -2.2077   0.1346   2.6488   7.5762 
+-13.7123  -2.1989   0.1522   2.6313   7.6100 
 
 Coefficients:
              Estimate Std. Error t value Pr(>|t|)  
-(Intercept) 19.299912  10.834133   1.781    0.077 .
-Age          0.036644   0.678525   0.054    0.957  
-FOS          0.063330   0.254099   0.249    0.804  
-Stroop      -2.756099   3.434317  -0.803    0.424  
-NBack        0.079727   0.209681   0.380    0.704  
-Age:FOS      0.001373   0.015713   0.087    0.930  
+(Intercept) 18.976534  10.861934   1.747   0.0829 .
+Age          0.032645   0.678373   0.048   0.9617  
+FOS          0.064101   0.254119   0.252   0.8012  
+Stroop      -2.780644   3.435399  -0.809   0.4197  
+NBack        0.166925   0.406001   0.411   0.6816  
+Age:FOS      0.001383   0.015702   0.088   0.9299  
 ---
 Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
 
 Residual standard error: 3.761 on 138 degrees of freedom
   (13 observations deleted due to missingness)
-Multiple R-squared:  0.0424,	Adjusted R-squared:  0.007701 
-F-statistic: 1.222 on 5 and 138 DF,  p-value: 0.3021
+Multiple R-squared:  0.04257,	Adjusted R-squared:  0.007877 
+F-statistic: 1.227 on 5 and 138 DF,  p-value: 0.2997
 
 
 
@@ -34,19 +34,19 @@ lm(formula = Webb ~ FOS + Stroop + NBack, data = simp_df)
 
 Residuals:
      Min       1Q   Median       3Q      Max 
--13.7454  -2.1074   0.0699   2.7082   7.7419 
+-13.6920  -2.0749   0.0775   2.6288   7.8041 
 
 Coefficients:
             Estimate Std. Error t value Pr(>|t|)    
-(Intercept) 19.54610    2.17336   8.994 1.51e-15 ***
-FOS          0.09329    0.04917   1.897   0.0598 .  
-Stroop      -2.09287    3.31082  -0.632   0.5283    
-NBack        0.14583    0.19262   0.757   0.4503    
+(Intercept) 18.87737    2.20052   8.579 1.63e-14 ***
+FOS          0.09433    0.04886   1.930   0.0556 .  
+Stroop      -2.18295    3.32038  -0.657   0.5120    
+NBack        0.30003    0.36634   0.819   0.4142    
 ---
 Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
 
-Residual standard error: 3.743 on 140 degrees of freedom
+Residual standard error: 3.742 on 140 degrees of freedom
   (13 observations deleted due to missingness)
-Multiple R-squared:  0.03768,	Adjusted R-squared:  0.01706 
-F-statistic: 1.827 on 3 and 140 DF,  p-value: 0.1449
+Multiple R-squared:  0.03835,	Adjusted R-squared:  0.01774 
+F-statistic: 1.861 on 3 and 140 DF,  p-value: 0.139
 

@@ -4,7 +4,7 @@
 
 # Written by: Camille Phaneuf-Hadd (cphaneuf@g.harvard.edu)
 #             Shuyao Wang (shuyao_wang@fas.harvard.edu)
-# Last updated: 4/21/26
+# Last updated: 12/8/26
 
 ### Define Plotting Objects -----
 
@@ -66,10 +66,10 @@ stroop_dash <- geom_hline(yintercept = 0, linetype = 'dashed')
 stroop_line <- geom_hline(yintercept = c(-.6, -.4, -.2, .2), color = 'grey90') 
 
 # Set working memory plot variables
-nback_x_axis <- scale_x_continuous(breaks = seq(-7.5, 2.5, by = 2.5))
-nback_y_axis <- scale_y_continuous(breaks = seq(-7.5, 2.5, by = 2.5))
+nback_x_axis <- scale_x_continuous(breaks = seq(0, 4.4, by = 1.1))
+nback_y_axis <- scale_y_continuous(breaks = seq(0, 4.4, by = 1.1))
 nback_dash <- geom_hline(yintercept = 0, linetype = 'dashed') 
-nback_line <- geom_hline(yintercept = c(-7.5, -5, -2.5, 2.5), color = 'grey90') 
+nback_line <- geom_hline(yintercept = seq(1.1, 4.4, by = 1.1), color = 'grey90') 
 
 # Set situation selection plot variables
 ss_y_axis <- scale_y_continuous(breaks = seq(6, 30, by = 6)) 

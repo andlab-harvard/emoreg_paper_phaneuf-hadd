@@ -3,7 +3,7 @@
 ###################################
 
 # Written by: Camille Phaneuf-Hadd (cphaneuf@g.harvard.edu)
-# Last updated: 4/21/26
+# Last updated: 12/8/26
 
 ### Rundown -----
 
@@ -226,8 +226,8 @@ arc.strength(dag_ref, data = dag_df) # confirming that there are no more non-sig
 arc.strength(dag_ref, data = dag_df, criterion = "cor") # confirming that "cor" is the criterion, so the strength values = p-values
 
 # Compare original DAG with pared-down DAG (BIC is default metric)
-bnlearn::score(dag, data = dag_df) # -2184.933
-bnlearn::score(dag_ref, data = dag_df) # -2161.565
+bnlearn::score(dag, data = dag_df) # -2089.475
+bnlearn::score(dag_ref, data = dag_df) # -2066.01
 # dag_spec_ref BIC is closer to 0 --> dag_spec_ref is the better fitting DAG
 
 # Save key DAG outputs

@@ -4,7 +4,7 @@
 
 # Written by: Camille Phaneuf-Hadd (cphaneuf@g.harvard.edu)
 #             Shuyao Wang (shuyao_wang@fas.harvard.edu)
-# Last updated: 10/29/26
+# Last updated: 12/8/26
 
 ### Rundown -----
 
@@ -256,7 +256,7 @@ ggsave(paste0(out_scatters_path, "stroop_erq_s.png"), width = 7, height = 5)
 # Plot N-Back performance and ERQ-R scores
 range(nback_erq_r_age$dprime_2back)
 ggplot(nback_erq_r_age, aes(x = dprime_2back, y = erq_r_total)) +
-  scale_x_continuous(breaks = seq(-7, 3, by = 2)) +
+  nback_x_axis +
   cr_y_axis+
   cr_dash +
   cr_line +
