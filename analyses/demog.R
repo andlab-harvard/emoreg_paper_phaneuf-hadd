@@ -4,7 +4,7 @@
 
 # Written by: Camille Phaneuf-Hadd (cphaneuf@g.harvard.edu)
 #             Shuyao Wang (shuyao_wang@fas.harvard.edu)
-# Last updated: 4/20/26
+# Last updated: 12/8/26
 
 # Inputs: demographic data
 # Computes: 
@@ -19,8 +19,7 @@
 # Load needed libraries
 require(pacman) # for p_load()
 p_load(tidyverse, # for df manipulation
-       dplyr, # for %>% and other operators
-       readxl) # for read_excel()
+       dplyr) # for %>% and other operators
 
 # Load shared EmoReg variables
 source("utilities.R")

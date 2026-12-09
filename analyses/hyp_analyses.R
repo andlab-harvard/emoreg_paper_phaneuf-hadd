@@ -228,7 +228,7 @@ arc.strength(dag_ref, data = dag_df, criterion = "cor") # confirming that "cor" 
 # Compare original DAG with pared-down DAG (BIC is default metric)
 bnlearn::score(dag, data = dag_df) # -2089.475
 bnlearn::score(dag_ref, data = dag_df) # -2066.01
-# dag_spec_ref BIC is closer to 0 --> dag_spec_ref is the better fitting DAG
+# dag_ref BIC is closer to 0 --> dag_ref is the better fitting DAG
 
 # Save key DAG outputs
 sink(paste0(out_dags_path, 'dags.txt')) # write to file instead of the terminal
